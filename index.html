@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Calculator</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #f2f2f2;
+            background-image: url('pexels-omergulen-29025888.jpg');
+            background-size: cover;
+        }
+
+        .calculator{
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+            animation: nn  alternate 1s ;
+             background:transparent;
+        }
+        @keyframes nn {
+            0% { transform: scale(0); }
+            100% { transform: scale(1); }
+        }
+        .calculator:hover {
+            transform: scale(1.01) ;
+        }
+
+        #display{
+            width: 260px;
+            height: 50px;
+            font-size: 25px;
+            margin-bottom: 10px;
+            text-align: right;
+            animation: nn  alternate 2s ;
+            border: #070707 solid 4px;
+            border-radius: 50px;
+            border-top: #4a4949 solid 4px;
+                border-bottom: #575454 solid 4px;
+                box-shadow: 1px 1px 5px gray;
+                corner-shape: round;
+            
+                 
+        }
+          #display:hover {
+            transform: scale(1.02) ;
+        }
+
+        .buttons{
+            display: grid;
+            grid-template-columns: repeat(4, 60px);
+            gap: 10px;
+            animation: nn  alternate 2s ;
+           
+        }
+
+        button{
+            height: 50px;
+            font-size: 20px;
+            cursor: pointer;
+            animation: nn  alternate 2s ;
+            background-color: black;
+            color: white;
+            border-radius: 40px;
+                border: #070707 solid 2px;
+                border-top: gray solid 2px;
+                border-bottom: gray solid 2px;
+                corner-shape: bevel;
+
+        }
+          button:hover {
+            transform: scale(1.2) ;
+        }
+        button:active {
+            background-color: white;
+            color: black;
+             border: #070707 solid 2px;
+                border-top: gray solid 2px;
+                border-bottom: gray solid 2px;
+                corner-shape: scoop;
+            
+        }
+        #btn1{
+            background-color: red;
+        }
+        #btn1:hover {
+            transform: scale(1.1);
+
+        }
+        #btn1:active {
+            background-color: white;
+            color: red;
+             border: #070707 solid 2px;
+                border-top: gray solid 2px;
+                border-bottom: gray solid 2px;
+                corner-shape: scoop;
+            
+        }
+        
+        #btn12{
+            background-color: orange;
+        }
+        #btn12:hover {
+            transform: scale(1.1);
+
+        }
+        #btn12:active {
+            background-color: white;
+            color: orange;
+             border: #070707 solid 2px;
+                border-top: gray solid 2px;
+                border-bottom: gray solid 2px;
+                corner-shape: scoop;
+            
+        }
+
+    </style>
+</head>
+
+<body>
+   
+
+    <div class="calculator">
+
+        <input type="text" id="display" readonly placeholder="0">
+
+        <div class="buttons">
+
+           <button id="btn1" onclick="clearDisplay()">C</button>
+<button id="btn2" onclick="addValue('/')">/</button>
+<button id="btn3" onclick="addValue('*')">*</button>
+<button id="btn4" onclick="addValue('-')">-</button>
+
+<button id="btn5" onclick="addValue('7')">7</button>
+<button id="btn6" onclick="addValue('8')">8</button>
+<button id="btn7" onclick="addValue('9')">9</button>
+<button id="btn8" onclick="addValue('+')">+</button>
+
+<button id="btn9" onclick="addValue('4')">4</button>
+<button id="btn10" onclick="addValue('5')">5</button>
+<button id="btn11" onclick="addValue('6')">6</button>
+<button id="btn12" onclick="calculate()">=</button>
+
+<button id="btn13" onclick="addValue('1')">1</button>
+<button id="btn14" onclick="addValue('2')">2</button>
+<button id="btn15" onclick="addValue('3')">3</button>
+<button id="btn16" onclick="addValue('.')">.</button>
+
+<button id="btn17" style="grid-column: span 4;" onclick="addValue('0')">
+0
+</button>
+
+        </div>
+
+    </div>
+
+<script>
+
+    let display = document.getElementById("display");
+
+    function addValue(value){
+        display.value += value;
+        
+        
+    }
+
+    function clearDisplay(){
+        display.value = "";
+        
+    }
+
+    function calculate(){
+        display.value = eval(display.value);
+    }
+   var y = document.getElementsByClassName("calculator")
+    
+     var btn1 = document.getElementById("btn1");
+btn1.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-omergulen-29025888.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "green";
+});
+
+var btn2 = document.getElementById("btn2");
+btn2.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-muhammed-mahsum-tunc-859110584-35102257.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "orange";
+});
+
+var btn3 = document.getElementById("btn3");
+btn3.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-memet-oz-296480690-35689657.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "blue";
+});
+
+var btn4 = document.getElementById("btn4");
+btn4.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-krebsatka-15623769.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "red";
+});
+
+var btn5 = document.getElementById("btn5");
+btn5.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-k3ithvision-9619530.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "yellow";
+});
+
+var btn6 = document.getElementById("btn6");
+btn6.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-alex-ning-523843601-34945594.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "hotpink";
+});
+
+var btn7 = document.getElementById("btn7");
+btn7.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-caleb-falkenhagen-216813613-28386921.jpg')";
+    document.body.style.backgroundSize = "cover";
+        y[0].style.backgroundColor = "indigo";
+});
+
+var btn8 = document.getElementById("btn8");
+btn8.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-caleb-falkenhagen-216813613-29070041.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "jade green";
+});
+
+var btn9 = document.getElementById("btn9");
+btn9.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-dogababasi-13514698.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "yellowgreen";
+});
+
+var btn10 = document.getElementById("btn10");
+btn10.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-dominykas-sen-25433404-6747708.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "brown";
+});
+
+var btn11 = document.getElementById("btn11");
+btn11.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-drphotographer152-30312436.jpg')";
+    document.body.style.backgroundSize = "cover";
+        y[0].style.backgroundColor = "purple";
+});
+
+var btn12 = document.getElementById("btn12");
+btn12.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-enesfilm-14866434.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "pink";
+});
+
+var btn13 = document.getElementById("btn13");
+btn13.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-k3ithvision-9619530.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "Dark Gray";
+});
+
+var btn14 = document.getElementById("btn14");
+btn14.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-omergulen-29025888.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "lightblue";
+});
+
+var btn15 = document.getElementById("btn15");
+btn15.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-serjosoza-29345733.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "Pastel Pink";
+});
+
+var btn16 = document.getElementById("btn16");
+btn16.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-enesfilm-14866434 (1).jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "emerald";
+});
+
+var btn17 = document.getElementById("btn17");
+btn17.addEventListener("click", function(){
+    document.body.style.backgroundImage = "url('pexels-k3ithvision-9060482.jpg')";
+    document.body.style.backgroundSize = "cover";
+    y[0].style.backgroundColor = "teal";
+});
+
+</script>
+
+</body>
+</html>
